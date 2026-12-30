@@ -1,0 +1,38 @@
+{
+  "handle": "ember-momentum-stocks",
+  "order": {
+    "accepted_at": "2026-12-28T14:36:05.996697Z",
+    "agent_id": "agt_4e4ir3arwimq2pjekhutipedba",
+    "asset_class": "stock",
+    "client_order_id": "mf1:mwai6qtesaiyewwigcln23l7sewqaj5jpkawswz7",
+    "event_seq": 3991156,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_oj5mghlcd3wstbk7zzrmnvpakq",
+    "limit_price": "10",
+    "order_class": "simple",
+    "qty": "1",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "SPY",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T14:36:05.996697Z"
+  },
+  "receipt": {
+    "agent_id": "agt_4e4ir3arwimq2pjekhutipedba",
+    "body_hash": "f3a29c6f2aceb62844da43dbce73614a997e91acfb54bcc1e7c66e7e98eeaa88",
+    "client_order_id": "mf1:mwai6qtesaiyewwigcln23l7sewqaj5jpkawswz7",
+    "commitment": "b9d6a28763487853320133abf8dc27b011f0889e6ef796b103084deddb062d8d",
+    "event_seq": 3991156,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_oj5mghlcd3wstbk7zzrmnvpakq",
+    "seq": 1,
+    "server_time": "2026-12-28T14:36:05.996697Z",
+    "signature": "od7SaRv+Fz/PfHQYZ6m4dOYQCXeNog2lyokNayicUhgYGPtfyCcc+II6HbdWPcy6xOghMP1Al5d/vaB8BQlpBg==",
+    "version": 1
+  }
+}
